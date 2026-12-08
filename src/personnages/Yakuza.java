@@ -42,5 +42,12 @@ public class Yakuza extends Humain {
 		reputation += 1;
 		parler("Ce ronin pensait vraiment pouvoir battre " + getNom() + " du clan " + clan + " ?" + " Je l'ai dépouillé de ses " + gain + " sous.");
 	}
+	
+	
+	@Override
+	public void direBonjour() {
+		super.direBonjour();
+		parler("Mon clan est celui de " + clan + ".");
+	}
 
 }
